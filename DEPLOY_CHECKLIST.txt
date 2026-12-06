@@ -1,0 +1,11 @@
+VILAS AI TRADING BOT — CLOUD DEPLOY CHECKLIST
+[ ] GitHub account available
+[ ] New repository created
+[ ] app.py uploaded at repository root
+[ ] engine.py uploaded
+[ ] requirements.txt uploaded
+[ ] .streamlit/config.toml uploaded
+[ ] Streamlit Community Cloud connected to GitHub
+[ ] App deployed and HTTPS URL opened on iPhone Safari
+[ ] Test scan completed; provider errors reviewed
+[ ] Paper-only mode confirmed; no live credentials configured
